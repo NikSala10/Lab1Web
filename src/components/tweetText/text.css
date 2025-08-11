@@ -1,0 +1,52 @@
+.fit {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 14px;
+  margin-top: 8px;
+  color: #71767b;
+}
+
+.fit .all {
+  display: flex;
+  gap: 65px;
+  margin-left: 3rem;
+}
+
+.non {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+.non p{
+    margin: 0;
+}
+.non svg {
+  width: 17px;
+  height: 17px;
+  fill: #71767b;
+}
+
+.non:hover svg {
+  fill: #1d9bf0; /* Color hover estilo Twitter */
+}
+
+.non:hover p {
+  color: #1d9bf0;
+}
+
+.fit .fav {
+  display: flex;
+  gap: 10px;
+}
+
+.fit .fav svg {
+  width: 18px;
+  height: 18px;
+  fill: #71767b;
+  cursor: pointer;
+}
+
+.fit .fav svg:hover {
+  fill: #f91880; /* Hover color rosa estilo "like" */
+}

@@ -1,0 +1,55 @@
+/* HEADER */
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-top: -0.65rem;
+}
+
+.header .hd {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.header .hd img {
+  width: 41px;
+  height: 41px;
+  border-radius: 50%;
+}
+
+.header .hd p {
+  margin: 0;
+  margin-top: -0.8rem;
+  font-size: 15px;
+}
+
+.header .hd p:nth-child(2) {
+  font-weight: bold;
+}
+
+.header .hd p:nth-child(4) {
+  color: #71767b;
+}
+.time{
+    color: #6C7075;
+}
+
+.header .dot {
+  display: flex;
+  gap: 6px;
+}
+.hd svg {
+      margin-top: -0.8rem;
+}
+.header svg {
+  fill: #1d9bf0;
+  width: 18px;
+  height: 18px;
+  cursor: pointer;
+
+}
+.header .dot svg {
+  fill: #71767B;
+  margin-top: 0.7rem;
+}

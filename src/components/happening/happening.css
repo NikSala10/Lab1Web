@@ -1,0 +1,135 @@
+.penning {
+    background-color: #000;
+    color: white;
+    font-family: Arial, sans-serif;
+    border-bottom: 1px solid #2f3336;
+    max-width: 600px;
+}
+.first{
+    padding-left: 1rem;
+    background-color: #000;
+    color: white;
+    font-family: Arial, sans-serif;
+    border-bottom: 1px solid #2f3336;
+    max-width: 600px;
+    flex-direction: column;
+    display: flex;
+}
+
+.for {
+    display: flex;
+    margin-top: 0.65rem;
+    justify-content: center;
+    gap: 15rem;
+    font-weight: bold;
+    border-bottom: 1px solid #2f3336;
+}
+
+.for p:first-child {
+    color: #ffffff;
+    position: relative; /* para que el ::after se posicione relativo a este */
+    padding-bottom: 1.1rem; /* un poco más para el espacio de la línea */
+}
+
+.for p:first-child::after {
+    content: "";
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 105%;
+    height: 4px;
+    background-color: #1d9bf0;
+    border-radius: 50px;
+}
+
+.for p {
+    cursor: pointer;
+    margin: 0;
+    font-size: 14.5px;
+}
+
+.penning > div:nth-child(2) {
+    display: flex;
+    gap: 10px;
+}
+
+.penning > div:nth-child(2) p {
+    background-color: #5b4035;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-weight: regular;
+    font-size: 20px;
+}
+
+.penning > div:nth-child(2) h1 {
+    font-size: 20px;
+    font-weight: normal;
+    color: #71767B;
+}
+
+.flex {
+    display: flex;
+    align-items: center; 
+    margin-bottom: 1.1rem;
+}
+
+.icon {
+    display: flex;
+    align-items: center;
+    gap: 16.5px;
+}
+
+.icon svg {
+    width: 20px;
+    height: 20px;
+    cursor: pointer;
+    fill: #1d9bf0ff;
+}
+
+#post-button {
+    background-color: #787A7A;
+    border: none;
+    color: #080A0D;
+    width: 4rem;
+    height: 2.2rem; 
+    border-radius: 20px;
+    font-size: 14.8px;
+    font-weight: bold;
+    cursor: pointer;
+   display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 0;
+}
+
+.penning > div:last-child {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-top: 15px;
+}
+
+.flex{
+    display: flex;
+    gap: 14rem;
+    padding-left: 3.1rem;
+    margin-top: -0.75rem;
+    margin-bottom: 0.7rem;
+}
+.divp {
+    margin-top: -0.22rem;
+    padding-top: 0;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+#count-posts{
+    text-align: center;
+    font-size: 15.5px;
+    color: #1d9bf0;
+    padding: 15px;
+}

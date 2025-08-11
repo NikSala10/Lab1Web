@@ -1,0 +1,12 @@
+:root {
+  font-family: TwitterChirp, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+  color: rgba(255, 255, 255, 0.87);
+  background-color: black;
+  scrollbar-color: rgb(62, 65, 68) rgb(22, 24, 28);
+}
+
+svg {
+  fill: white;
+  width: 24px;
+  height: 24px;
+}

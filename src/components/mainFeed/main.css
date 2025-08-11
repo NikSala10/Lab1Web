@@ -1,0 +1,8 @@
+.main {
+    justify-content: center;
+    background-color: transparent; /* sin fondo */
+    border: 1px solid #2f3336;
+    margin-left: 395px;  /* ancho del LeftSidebar */
+    width: 39.8%;    
+    border-top: none;    
+}

@@ -1,0 +1,90 @@
+.left {
+    width: 20%;
+    margin-left: 8.7rem;
+    margin-top: 0.3rem;
+    display: flex;
+    flex-direction: column;
+    gap: 1.6rem;
+    position: fixed;
+}
+#logo{
+    width: 1.9rem;
+    height: 1.9rem;
+}
+.left svg {
+    width: 1.6rem;
+    height: 1.6rem;
+}
+
+button {
+    background-color: #e6ebef; /* gris muy claro */
+    color: black;
+    border: none;
+    border-radius: 50px;
+    padding: 17px 20px;
+    width: 14.5rem;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: -1.8rem;
+    margin-left: -0.8rem;
+}
+
+button:hover {
+    background-color: #d8dde1;
+}
+
+/* Contenedor principal del perfil */
+.profile {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-family: Arial, sans-serif;
+    color: white;
+    margin-top: 1rem;
+}
+
+/* Circulo inicial (N) */
+.profile .circule {
+    background-color: #5b4035; /* marrón */
+    color: white;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: regular;
+    font-size: 20px;
+    margin: 0;
+}
+
+/* Texto de nombre y usuario */
+.profile div {
+    display: flex;
+    flex-direction: column;
+    line-height: 1.5;
+}
+
+.profile div p {
+    margin: 0;
+    font-size: 14.8px;
+    font-weight: 300;
+}
+
+.profile div p:first-child {
+    font-weight: bold;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    max-width: 150px; /* límite de ancho para truncar */
+}
+
+.arroba {
+    color: #5F6367;
+}
+.profile svg {
+    width: 18px;
+    height: 18px;
+    margin-left: 0.5rem;
+}

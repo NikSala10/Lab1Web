@@ -1,0 +1,50 @@
+.items {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    padding: 10px ;
+    cursor: pointer;
+    padding-left: 0;
+}
+
+.items:hover {
+    background-color: #1d1f23; /* gris oscuro al pasar el mouse */
+}
+
+.text {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+    font-family: Arial, sans-serif;
+}
+
+.text p {
+    margin: 0;
+}
+
+/* Texto superior (categoría) */
+.text p:first-child {
+    font-size: 12.5px;
+    color: #71767b;
+}
+
+/* Texto principal (trending topic) */
+.text p:nth-child(2) {
+    font-size: 15px;
+    font-weight: bold;
+    color: white;
+}
+
+/* Texto inferior (número de posts) */
+.text p:last-child {
+    font-size: 13px;
+    color: #71767b;
+}
+
+/* Icono de tres puntos */
+.items svg {
+    width: 18px;
+    height: 18px;
+    fill: #71767b;
+    flex-shrink: 0;
+}
